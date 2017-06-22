@@ -8,6 +8,7 @@
 ### HPX 
   - Download: https://github.com/STEllAR-GROUP/hpx
   - Manual: http://stellar-group.github.io/hpx/docs/html/index.html
+  - Dependencies: boost libraries, hwloc, jemalloc
 
 ## Parallel Random Number Generators
 ### mt19937 
