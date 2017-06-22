@@ -13,7 +13,7 @@
 ## Parallel Random Number Generators
 ### mt19937 
   - Instructions: https://stackoverflow.com/questions/21237905/how-do-i-generate-thread-safe-uniform-random-numbers
-  - Include header <random>
+  - Include headers <random> and <thread>
 ### omprng 
   - Website: http://homepage.divms.uiowa.edu/~mbognar/omprng/
   - Include header "omprng.h"
