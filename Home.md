@@ -22,7 +22,7 @@
 ## Arbitrary Precision Library
 ### GMP 
   - Website: https://gmplib.org/
-  - Include headers <gmp.h> and <gmpxx.h>
+  - Include headers < gmp.h > and < gmpxx.h >
   - Compile with flags: -I/path/to/gmp-6.1.2 -L/path/to/lib_w/_lgmp_lgmpxx -lgmpxx -lgmp
 
 ## Cross-Compilation Toolchain
