@@ -6,7 +6,8 @@
   - Include header <omp.h> in files parallelized with OpenMP
   - Compile with flag -fopenmp
 ### HPX 
-  - http://stellar-group.github.io/hpx/docs/html/index.html
+  - Download: https://github.com/STEllAR-GROUP/hpx
+  - Manual: http://stellar-group.github.io/hpx/docs/html/index.html
 
 ## Parallel Random Number Generators
 ### mt19937 
