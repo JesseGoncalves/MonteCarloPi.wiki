@@ -3,7 +3,7 @@
 ## Parallelization Libraries
 ### OpenMP 
   - Guide: https://computing.llnl.gov/tutorials/openMP/
-  - Include header <omp.h> in files parallelized with OpenMP
+  - Include header < omp.h > in files parallelized with OpenMP
   - Compile with flag -fopenmp
 ### HPX 
   - Download: https://github.com/STEllAR-GROUP/hpx
@@ -13,7 +13,7 @@
 ## Parallel Random Number Generators
 ### mt19937 
   - Instructions: https://stackoverflow.com/questions/21237905/how-do-i-generate-thread-safe-uniform-random-numbers
-  - Include headers <random> and <thread>
+  - Include headers < random > and < thread >
 ### omprng 
   - Website: http://homepage.divms.uiowa.edu/~mbognar/omprng/
   - Include header "omprng.h"
