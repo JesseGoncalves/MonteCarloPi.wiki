@@ -25,5 +25,5 @@
 
 ## Cross-Compilation Toolchain
 ### Raspberry Pi
-  - Instructions: https://github.com/raspberrypi/tools
-
+  - Download: https://github.com/raspberrypi/tools
+  - Instructions: https://stackoverflow.com/questions/19162072/installing-raspberry-pi-cross-compiler/19269715#19269715?newreg=05dd30d7184d4c518e31a1d2789962b8
