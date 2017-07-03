@@ -29,4 +29,4 @@
 ### Raspberry Pi
   - Download: https://github.com/raspberrypi/tools
   - Instructions: https://stackoverflow.com/questions/19162072/installing-raspberry-pi-cross-compiler/19269715#19269715?newreg=05dd30d7184d4c518e31a1d2789962b8
-  - Gist: https://gist.github.com/JesseGoncalves/590fdc71456a7b78be88e020dcc03ccd
+  - Toolchain Files: https://gist.github.com/JesseGoncalves/590fdc71456a7b78be88e020dcc03ccd
